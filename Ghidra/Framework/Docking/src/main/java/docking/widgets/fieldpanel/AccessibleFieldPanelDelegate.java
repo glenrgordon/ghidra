@@ -113,7 +113,6 @@ public class AccessibleFieldPanelDelegate {
 	 * @param trigger the event trigger
 	 */
 	public void setCaret(FieldLocation newCursorLoc, EventTrigger trigger) {
-<<<<<<< HEAD
 
 		if (!isFocused()) {
 			return;
